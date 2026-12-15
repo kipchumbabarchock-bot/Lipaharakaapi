@@ -19,7 +19,7 @@ const PORT = Number(process.env.PORT || 3000);
 const API_KEY = process.env.LIPA_HARAKA_API_KEY || "";
 const CALLBACK_SECRET = process.env.LIPA_HARAKA_CALLBACK_SECRET || "";
 const PUBLIC_BASE_URL = (process.env.PUBLIC_BASE_URL || "https://swiftserver-production.up.railway.app").replace(/\/+$/, "");
-const CHANNEL_ID = String(process.env.LIPA_HARAKA_CHANNEL_ID || "16");
+const CHANNEL_ID = String(process.env.LIPA_HARAKA_CHANNEL_ID || "00045");
 const LIPA_URL = "https://lipaharakaapis.co.ke/api.php?action=api_stk";
 
 // Lightweight in-memory status cache. Use a database for persistence in production.
