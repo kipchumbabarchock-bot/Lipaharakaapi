@@ -1,0 +1,16 @@
+{
+  "name": "lipaharaka-stk-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Lipa Haraka STK Push backend with PostgreSQL persistence and open CORS",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js", "check": "node --check server.js" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "pg": "^8.13.1"
+  }
+}
